@@ -8,7 +8,7 @@ Computer Science Professor at the Faculty of Informatics and Computer Science, U
 
 ### 🔬 Projects
 
-> *Source code is private. Descriptions are shared for academic and collaboration purposes.*
+> *Source code is private. Descriptions are shared for academic and collaboration purposes. Access to the source code is available on request for researchers, reviewers, and potential collaborators — contact me at lazarstosic@gmail.com.*
 
 #### 🧠 AI Scientific Reviewer System *(current version: v2)*
 
